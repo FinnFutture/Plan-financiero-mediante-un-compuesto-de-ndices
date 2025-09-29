@@ -1,1 +1,3 @@
-# Plan-financiero-mediante-un-compuesto-de-ndices
+# Plan-financiero-mediante-un-compuesto-de-índices
+El tema que se desarrollará a continuación, posiblemente con mejor criterio, debería estar ubicado dentro de lo específico a la programación financiera, pero tratándose de ratios y aun admitiendo que no forma parte del análisis financiero, ha parecido conveniente incluirlo aquí, para lograr un panorama completo sobre la utilización de las relaciones contables.
+El método consiste, expresándolo simplemente, en invertir el análisis tradicional y en lugar de confeccionar comparaciones entre rubros, o grupos de partidas de un estado contable, persiguiendo una interpretación más acabada de su significado, se procede en sentido inverso, partiendo de dichas relaciones, para elaborar un estado contable proyectado o proforma.
